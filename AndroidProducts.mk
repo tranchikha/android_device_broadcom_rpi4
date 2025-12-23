@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2024 KhaTran
+# Copyright (C) 2025 KhaTran
 # 
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -14,8 +14,6 @@
 # limitations under the License.
 # 
 
-PRODUCT_MAKEFILES := $(LOCAL_DIR)/rpi4.mk
-
-COMMON_LUNCH_CHOICES := \
-    rpi4-userdebug \
-    rpi4-eng
+PRODUCT_MAKEFILES := \
+    rpi4_atablet:$(LOCAL_DIR)/rpi4.mk \
+    rpi4_atv:$(LOCAL_DIR)/rpi4.mk
