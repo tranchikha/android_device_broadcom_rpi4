@@ -14,6 +14,8 @@
 # limitations under the License.
 # 
 
+BASE_PRODUCT := $(shell echo $(TARGET_PRODUCT) | sed 's/_.*//')
+
 PRODUCT_MAKEFILES := \
     rpi4_atablet:$(LOCAL_DIR)/rpi4.mk \
     rpi4_atv:$(LOCAL_DIR)/rpi4.mk
